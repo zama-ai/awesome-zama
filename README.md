@@ -39,7 +39,6 @@
 
 ### Whitepaper and Litepapers
 - [FHEVM Litepaper](https://docs.zama.ai/protocol/zama-protocol-litepaper): Litepaper about the cross-chain protocol for smart contracts – June 2025
-- [FHEVM whitepaper](https://github.com/zama-ai/fhevm/blob/main/fhevm-whitepaper.pdf): Whitepaper about the cross-chain protocol for smart contracts – June 2025
 - [FHEVM V2: Confidential EVM Smart Contracts using Fully Homomorphic Encryption](https://github.com/zama-ai/fhevm-solidity/blob/main/fhevm-whitepaper-v2.pdf) – December 2024
 - [FHEVM: Confidential EVM Smart Contracts using Fully Homomorphic Encryption](https://github.com/zama-ai/fhevm-solidity/blob/main/fhevm-whitepaper.pdf) – September 2023
 
@@ -57,9 +56,8 @@
 ### Repositories
 
 **Core**
-- [fhevm](https://github.com/zama-ai/fhevm): Core framework of the Zama Confidential Blockchain Protocol — enables confidential smart contracts on EVM-compatible chains with end-to-end encrypted transactions and state
+- [zama-protocol](https://github.com/zama-ai/zama-protocol): Smart contracts of the Zama Confidential Blockchain Protocol
 - [tfhe-rs](https://github.com/zama-ai/tfhe-rs): Pure Rust implementation of the TFHE scheme, powering FHEVM's encrypted computation
-- [kms](https://github.com/zama-ai/kms): Key Management System for the Zama Protocol — decentralized MPC network for FHE key generation and threshold decryption
 - [mpc-operator](https://github.com/zama-ai/mpc-operator): Tooling for running MPC operator nodes for the Zama Protocol
 
 - [hpu](https://github.com/zama-ai/hpu_fpga): Zama's Homomorphic Processing Unit (HPU) is a SystemVerilog-based hardware implementation targeting AMD Alveo V80 FPGA board. 
