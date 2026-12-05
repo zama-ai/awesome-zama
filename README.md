@@ -273,15 +273,15 @@ Sorted by date, most recent first
 ### Research Papers and Publications
 Research papers and publications by the Zama team sorted by date
 
-- Practical adaptor signatures for NP from online/offline NIZK [[ePrint version](https://eprint.iacr.org/2026/2155)] - December 2026 - ASIACRYPT 2026
-- Improved multi-party distributed point functions from oblivious tensor evaluation [[ePrint version](https://eprint.iacr.org/2026/1942)] - December 2026 - ASIACRYPT 2026
-- Blind verifiable delay functions - December 2026 - ASIACRYPT 2026
-- SPoCK: Sequential proofs of complete knowledge - December 2026 - ASIACRYPT 2026
+- [Practical adaptor signatures for NP from online/offline NIZK](https://doi.org/10.1007/978-3-032-45142-2_10) [[ePrint version](https://eprint.iacr.org/2026/2155)] - December 2026 - ASIACRYPT 2026
+- [Blind verifiable delay functions](https://doi.org/10.1007/978-3-032-45153-8_16) [[ePrint version](https://eprint.iacr.org/2026/737)] - December 2026 - ASIACRYPT 2026
+- [SPoCK: Sequential proofs of complete knowledge](https://doi.org/10.1007/978-3-032-45153-8_18) [[ePrint version](https://eprint.iacr.org/2026/738)] - December 2026 - ASIACRYPT 2026
+- [Improved multi-party distributed point functions from oblivious tensor evaluation](https://doi.org/10.1007/978-3-032-45166-8_6) [[ePrint version](https://eprint.iacr.org/2026/1942)] - December 2026 - ASIACRYPT 2026
 - [Hash function constructions from lightweight block ciphers for fully homomorphic encryption](https://doi.org/10.1145/3847161.3858424) [[ePrint version](https://eprint.iacr.org/2026/309)] - November 2026 - WAHC 2026
 - Individual cryptography from iterated squaring [[ePrint version](https://eprint.iacr.org/2026/2418)]- October 2026 - ePrint Archive
 - [Practical and efficient MPC from FHE, without ZKPoKs](https://doi.org/10.62056/a63z11w9p) [[ePrint version](https://eprint.iacr.org/2026/2403)]- October 2026 - Communications in Cryptology
 - Low-noise multi-value bootstrapping via log-unit lattice search and LUT shifting [[ePrint version](https://eprint.iacr.org/2026/2310)]- October 2026 - ePrint Archive
-- Snake-eye resistant and robust PKE from (ring-)LWE with small secrets - August 2026 - SAC 2026
+- Snake-eye resistant and robust PKE from (ring-)LWE with small secrets [[Preprint](https://sacworkshop.org/SAC26/preproceedings/SAC2026_1-final20.pdf)]- August 2026 - SAC 2026
 - Verifiable bootstrapping from lattice-based folding [[ePrint version](https://eprint.iacr.org/2026/1127)] - June 2026 - ePrint Archive
 - [Boolean arithmetic over 𝔽₂ from group commutators](https://doi.org/10.1007/978-3-032-27574-5_15) [[ePrint version](https://eprint.iacr.org/2026/701)] - June 2026 - WAIFI 2026
 - [Fully asymmetric anamorphic homomorphic encryption from LWE](https://doi.org/10.1007/978-3-032-25330-9_21) [[ePrint version](https://eprint.iacr.org/2025/328)] - May 2026 - EUROCRYPT 2026
