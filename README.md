@@ -57,7 +57,7 @@
 ### Repositories
 
 **Core**
-- [zama-protocol](https://github.com/zama-ai/zama-protocol): Smart contracts of the Zama Confidential Blockchain Protocol
+- [zama-protocol](https://github.com/zama-ai/zama-protocol): Smart contracts of the Zama Protocol
 - [tfhe-rs](https://github.com/zama-ai/tfhe-rs): Pure Rust implementation of the TFHE scheme, powering FHEVM's encrypted computation
 - [mpc-operator](https://github.com/zama-ai/mpc-operator): Tooling for running MPC operator nodes for the Zama Protocol
 
