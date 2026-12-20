@@ -378,6 +378,8 @@ Research papers and publications by the Zama team sorted by date
 Talks, posters, and presentations by Zama team sorted by date
 
 #### Peer-reviewed
+- Cache me if you can: Compressing TFHE evaluation keys for faster bootstrapping - April 2027 - FHE.org 2027
+- When sharing a bootstrapping is not enough: Low-noise multi-value bootstrapping for FHE toolchains - April 2027 - FHE.org 2027
 - Protecting high-value assets using robust MPC - May 2026 - TPMPC 2026
 - [Randomization in FHE and TFHE](https://fhe.org/conferences/conference-2026/resources/slides/1325_Smart.pdf) - March 2026 - FHE.org 2026
 - [Iterated hash functions over encrypted data: News from the front](https://fhe.org/conferences/conference-2026/resources/slides/1350_Joye.pdf) - March 2026 - FHE.org 2026
